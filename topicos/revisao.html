@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8">
+        <link rel="stylesheet" href="../css/style.css">
+        <title>Revisão | Monitoria-Teoria da Computação</title>
+    </head>
+
+<body>
+    <h1>Revisão 1° e 2° estágio</h1>
+    <hr>
+    <h2> Fundamentos e Conceito de Linguagem</h2>
+    <p> A teoria da Computação analisa quais problemas podem ser resolvidos através de modelos formais de máquina. Para isso, as entradas e saídas são representadas da seguinte maneira:</p>
+    <ul>
+        <li><strong>Alfabeto ( Σ ):</strong> Um conjunto finito não vazio de símbolos. Exemplos: {0,1}, {a,b}.</li>
+        <p></p>
+        <li><strong>Cadeia:</strong> Uma sequência finita de símbolos escolhidos a partir do alfabeto Σ.</li>
+        <p></p>
+            <ul>
+                <li>Comprimento(|w|): O número total de símbolos na cadeia w.</li>
+                <li>Cadeia vazia (ε): Como identificamos uma cadeia de tamanho 0.</li>
+            </ul>
+        <p></p>
+        <li><strong>Linguagem (L):</strong> Qualquer conjunto de cadeias finitas formadas por símbolos. Esse conjunto não possui elementos duplicados.
+    </ul>
+    
+    <h2>Operaçoes Fundamentais sobre Linguagens</h2>
+    Dadas duas linguagens A e B:
+    <ol>
+        <li><strong>União (A U B):</strong> { x | x ∈ A U x ∈ B}</li>    
+        <p> Exemplo: Considere o alfabeto Σ = {0,1} e as seguintes linguagens:
+        </p><p>A = {0,01,11} e B = {1,01,000}</p>
+        <p> A U B = {0, 1, 01, 11, 000}.</p>
+        <li><strong>Concatenaçao (A ° B ou AB):</strong> {xy | x ∈ A ∩ y ∈ B} 
+        <p> Exemplo: Considere o alfabeto Σ = {a,b,0,1} e as seguintes linguagens:
+        </p><p>A = {a,bb} e B = {0,01}</p>
+        <p> AB = {a0,a01, bb0, bb01}.</p>
+        </li>
+        <p>Vale lembrar que <span class="destaque"> a concatenação não é comutativa, então A°B e B°A geram resultados diferentes, concatenar qualquer cadeia com ε não altera a cadeia e concatenar qualquer linguagem L com a linguagem vazia, resulta sempre em vazio. </span></p>
+        <li><strong>Fecho de Kleene (A*):</strong> Representa zero ou mais repetições de cadeias da linguagem A, garantido a presença da cadeia vazia. Então, se formos listar as cadeiras de A, o primeiro elemento será ε.</li>
+        <li><strong>Fecho Positivo (A⁺):</strong> Representa uma ou mais repetições de cadeias da linguagem A. Sem incluir a cadeia vazia.</li>
+    </ol>
+        
+</body>
+</html>
